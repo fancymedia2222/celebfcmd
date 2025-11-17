@@ -1,0 +1,23 @@
+{
+  "sortedMiddleware": [],
+  "middleware": {},
+  "functions": {
+    "/api/create-link": {
+      "files": [
+        "server/edge-runtime-webpack.js",
+        "server/pages/api/create-link.js"
+      ],
+      "name": "pages/api/create-link",
+      "page": "/api/create-link",
+      "matchers": [
+        {
+          "regexp": "^/api/create\\-link$",
+          "originalSource": "/api/create-link"
+        }
+      ],
+      "wasm": [],
+      "assets": []
+    }
+  },
+  "version": 2
+}
